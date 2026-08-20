@@ -7,9 +7,9 @@ public record CashFlow(String id,
                        Instant createdAt,
                        BigDecimal amount,
                        String userId,
-                       String type, // "donation" ou "expense"
-                       String comment, // Présent si donation
-                       String reason, // Présent si expense
-                       ExpenseFrequency frequency // Présent si expense
+                       String type,
+                       String comment,
+                       String reason,
+                       ExpenseFrequency frequency 
 ){
 };
