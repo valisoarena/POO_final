@@ -1,0 +1,22 @@
+
+GET http://localhost:8080/cash-flows?type=donation
+Accept: application/json
+
+GET http://localhost:8080/cash-flows?type=expense
+Accept: application/json
+
+GET http://localhost:8080/users/usr-1/cash-flows
+Accept: application/json
+
+POST http://localhost:8080/expenses
+Content-Type: application/json
+
+{
+  "amount": 120.00,
+  "userId": "usr-1",
+  "reason": "Achat de fournitures",
+  "frequency": "MONTHLY"
+}
+
+GET http://localhost:8080/balance
+Accept: application/json
